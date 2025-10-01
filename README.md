@@ -33,4 +33,22 @@ Outro ponto importante abordado é a armazenagem controlada, que garante a prese
 
 Ao final da página, o visitante encontra um vídeo sobre o armazém, permitindo visualizar de perto como a vinheria mantém o cuidado e a tradição que consolidaram sua reputação ao longo dos anos.
 
--Página Vin
+-Página Vinho Branco (branco.html)-
+A página do Gaja Rossj-Bass Chardonnay/Sauvignon Blanc apresenta detalhes do vinho branco selecionado pela Vinheria Agnello. Logo no topo, o header mantém o menu de navegação para o "Ínicio", garantindo acesso fácil a essa página.
+
+Na sequência, encontra-se o nome do vinho e a imagem da garrafa em destaque.
+
+A página também apresenta a seção de harmonização, sugerindo queijos macios, peixes gordurosos grelhados e legumes frescos para combinar com o vinho. Por fim, há uma tabela com informações nutricionais detalhadas, incluindo calorias, carboidratos, açúcares e teor alcoólico por taça (150ml).
+
+-Página Vinhos Tintos (tinto.html)-
+A página do Don Melchor Cabernet Sauvignon segue a mesma estrutura visual do site, com header e menu de navegação fixos no topo. O nome do vinho e a imagem da garrafa aparecem centralizados e seguidos pelo preço.
+
+A seção de harmonização sugere pratos com cogumelos, carne vermelha e queijos curados. Informações nutricionais são exibidas em tabela, detalhando calorias, carboidratos, açúcares e teor alcoólico por taça (100ml).
+
+-Página Vinhos Rosés (rose.html)-
+A página do Perrier-Jouet Belle Epoque Rosé 2012 apresenta o vinho rosé com destaque centralizado, incluindo imagem e preço.
+
+A seção de harmonização indica sushi, queijo brie e frutas vermelhas como combinações ideais. Também contém tabela com informações nutricionais, incluindo calorias, carboidratos, açúcares e teor alcoólico por taça (150ml).
+
+# GitHub Pages
+link: https://vinicius-kozonoe.github.io/Vinharia-Agnello---CP1-Front-end/
